@@ -34,3 +34,13 @@ Una vez instalado el sistema, el repo [ansible](https://github.com/garz-org/ansi
 ## Proyecto PinEat
 
 [ansible](https://github.com/garz-org/ansible) · [docker](https://github.com/garz-org/docker) · [pineatDB](https://github.com/garz-org/pineatDB) · [frontend](https://github.com/garz-org/diseno-web)
+
+## Autores
+
+Proyecto del grupo **GARZ**, 3.º BH de la Escuela Superior de Informática (ESI, UTU), Uruguay, 2024.
+
+| Integrante | Rol | Trabajo principal |
+|---|---|---|
+| **Anna Mourelle** | Coordinadora (líder) | Infraestructura (Ansible, Docker), APIs, backoffice, frontend y base de datos |
+| **Zoé Cardoso** | Sub-coordinadora | Frontend |
+| **Gonzalo Gaite** | Miembro | Base de datos |
